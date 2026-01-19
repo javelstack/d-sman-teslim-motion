@@ -1,0 +1,29 @@
+Motion Capture Hand Raise Detector
+
+Bu proje, kameranı kullanarak iki elini kaldırmanı algılıyor ve ekrana büyük kırmızı yazı ve sesle haber veriyor.  
+Ellerini indirirsen ses duruyor ve `"ELLERINI INDIRDI"` mesajı çıkıyor.  
+Program 22. saniyede otomatik olarak bitiyor ve terminale `"DUSMAN TESLIM OLDU"` yazıyor.
+
+---
+
+Özellikler
+
+- Gerçek zamanlı el ve vücut hareketi algılama (Mediapipe Pose kullanıyor)
+- Sesli uyarı (MP3 dosyası ile)
+- Ekranda kırmızı büyük yazı ile durum gösterimi
+- Eller indirildiğinde ses duruyor
+- 22. saniyede otomatik bitiş
+
+---
+
+Gereksinimler
+
+- Python 3.11
+- OpenCV
+- Mediapipe
+- Pygame
+
+Kurmak için terminale şunu yazabilirsin:
+
+```bash
+py -3.11 -m pip install opencv-python mediapipe pygame
